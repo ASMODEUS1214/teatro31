@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Teatro Histórico - Página Oficial</title>
+    <!-- Google Fonts para tipografía moderna -->
+    <link href="https://fonts.googleapis.com/css?family=Montserrat:700,400&display=swap" rel="stylesheet">
+    <!-- model-viewer para modelos 3D -->
+    <script type="module" src="https://unpkg.com/@google/model-viewer/dist/model-viewer.min.js"></script>
+    <style>
+        :root {
+            --primary: #2d3142;
+            --accent: #ef8354;
+            --bg: #f6f7fb;
+            --white: #fff;
+            --shadow: 0 2px 8px rgba(44,49,66,0.08);
+        }
+        body {
+            margin: 0;
+            font-family: 'Montserrat', Arial, sans-serif;
+            background: var(--bg);
+            color: var(--primary);
+        }
+        header {
+            background: var(--primary);
+            color: var(--white);
+            padding: 2rem 1rem 1rem 1rem;
+            text-align: center;
+            position: relative;
+        }
+        header img {
+            width: 100%;
+            max-width: 500px;
+            height: auto;
+            border-radius: 1rem;
+            margin: 1rem auto 0 auto;
+            box-shadow: var(--shadow);
+            display: block;
+        }
+        h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+        }
+        .descripcion {
+            max-width: 800px;
+            margin: 2rem auto 1rem auto;
+            font-size: 1.15rem;
+            line-height: 1.7;
+            background: var(--white);
+            padding: 1.5rem;
+            border-radius: 1rem;
+            box-shadow: var(--shadow);
+        }
+        /* Navegación de pestañas */
+        .tabs-nav {
+            position: sticky;
+            top: 0;
+            background: var(--white);
+            display: flex;
+            justify-content: center;
+            gap: 1rem;
+            z-index: 10;
+            box-shadow: 0 2px 8px rgba(44,49,66,0.06);
+            padding: 0.5rem 0;
+        }
+        .tab-btn {
+            background: none;
+            border: none;
+            font-size: 1.1rem;
+            font-weight: 700;
+            color: var(--primary);
+            padding: 0.7rem 2rem;
+            border-radius: 2rem 2rem 0 0;
+            cursor: pointer;
+            transition: background 0.2s, color 0.2s;
+        }
+        .tab-btn.active {
+            background: var(--accent);
+            color: var(--white);
+        }
+        .tabs-content {
+            max-width: 1100px;
+            margin: 2rem auto;
+            background: var(--white);
+            border-radius: 1rem;
+            box-shadow: var(--shadow);
+            padding: 2rem 1rem;
+        }
+        /* Galería de videos */
+        .videos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+        .video-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .video-item iframe, .video-item video {
+            width: 100%;
+            max-width: 400px;
+            aspect-ratio: 16/9;
+            border-radius: 0.7rem;
+            box-shadow: var(--shadow);
+            background: #000;
+        }
+        .video-desc {
+            margin-top: 0.7rem;
+            font-size: 1rem;
+            text-align: center;
+        }
+        /* Galería de modelos 3D */
+        .models-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+        .model-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        model-viewer {
+            width: 100%;
+            max-width: 400px;
+            height: 320px;
+            background: #eaeaea;
+            border-radius: 0.7rem;
+            box-shadow: var(--shadow);
+        }
+        .model-desc {
+            margin-top: 0.7rem;
+            font-size: 1rem;
+            text-align: center;
+        }
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 1.5rem;
+            }
+            .tabs-content {
+                padding: 1rem 0.3rem;
+            }
+            .descripcion {
+                padding: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Teatro Histórico Nacional</h1>
+        <img src="imagen/31OCTUBRE-1.jpg" alt="Fachada del Teatro Histórico">
+    </header>
+    <div class="descripcion">
+        Fundado en el siglo XIX, el Teatro Histórico Nacional ha sido testigo de innumerables eventos culturales y artísticos. Su arquitectura emblemática y su legado lo convierten en un símbolo de la ciudad, albergando desde óperas clásicas hasta innovadoras puestas en escena contemporáneas.
+        TEATRO 31 DE OCTUBRE SITUADO EN SIGLO XX-BOLIVIA, ANTES LLAMADO TEATRO "LUZMILA A. PATIÑO DE BOISROUVRAY", Este es el histórico Teatro 31 de Octubre, ubicado en la Localidad de Siglo XX Norte Potosí Bolivia, es considerado uno de los íconos y más antiguos de la estructura, junto a su Par el Teatro SIMÓN I. PATIÑO del Distrito de Catavi, pues tienen las mismas características en su construcción, con paredes de Piedra Tallada y portales con un estilo único, además de tener en su momento esa resonancia ideal para no moverse y tener esa experiencia sonora en cada proyección de sus exelentes películas que se proyectaban.
+El Teatro 31 de Octubre, fue inaugurada el año de 1943, en los tiempos del Súper Millonario Simón I. Patiño, quien asignaba estos Monumentos y/o estructuras importantes, con nombres Propios de cada uno de su familia, en este Caso del Teatro y en otros Como el Hospital de Catavi "ALBINA PATIÑO". Este teatro es una Mole levantada en base a rocas talladas durante el Siglo XX, hoy parece quedar como un monumento al OLVIDO, con una fachada sucumbida por el tiempo, pues el abando se nota y a la gente parece no importarle en lo más minino su resurgimiento, cuando se ve de cerca.
+Al constatar de cerca este Monumento Precioso e incomparable, se ve esa soledad, es como si el hablara y llorara al darse cuenta que cuando alguien ya no sirve se le deja así, corroerse poco a poco cada día más, al sentirse solo y triste, recordando ese pasado prodigioso. Toda su estructura está completamente abandonada y descuidada, las puertas casi arruinadas por el tiempo, nos manifiestan que su Interior está casi lo mismo, con butacas destruidas, las cortinas que ya no se mueven en el escenario, baños higiénico destruídos sin agua y sin servicio; en una forma general está Postrado ahí en su soledad y olvidado por las Autoridades, en verdad este Teatro nos ha dado tantas Glorias en lo que concierne al cine, tanto Nacional cómo Internacional y las Actuaciones y veladas que disfrutábamos día a día. Es un gran Potencial Turístico que no se está Explotando 
+El Nombre de 31 de Octubre, fue Dada, una vez que las que las Minas y Empresas de los famosos Barones del Estaño, pasarán a manos del Estado Luego de la Revolución Nacional del año 1952 y como justo Homenaje aquella fecha donde se nacionalizó las Minas, pasando al Estado Boliviano aquel 31 de Octubre de 1952 dictándole justamente en los campos de María Barzola en la Localidad de Catavi, a partir de ahí hasta la fecha ese nombre a quedado sellado que se inmortaliza por siempre.
+Solo Recuerdos quedan de aquel pasado, dónde por ver una película se hacía lo posible o lo imposible por asistir a la misma, veía que eran rollos amarrados en gangochos que pesaban entre 20 Kls o más que en algunos caso incluso ayudabamos a trasladar en Catavi, pues era donde empezaba esa cabalgata ya que luego de proyectarse en el Teatro SIMÓN I. PATIÑO, los mismos rollos trasladaban al TEATRO 31 DE OCTUBRE que se proyectaban al día siguiente y posteriormente se llevaba al Tranque y cuando no había esa oportunidad de ver en Catavi lo más lógico era ver al día siguiente en el Teatro 31 de Octubre en SIGLO XX.
+Para esa época de los años 70 en una forma general proyectaban películas del Oeste, de Artes Marciales o de Chinitos cómo llamábamos, para Nosotros cada película era novedoso y motivos para imitar, por ejemplo en las Películas de Chinos, para volar o para romper árboles en la película entrenaban con piedras amarradas a los tobillos y de tanto entrenar podían volar de casa en casa o para romper árboles metían las manos a la arena caliente y así fácilmente rompían todo lo querían. Nosotros al Mando de Nuestro Maestro Sacarias Mamani (Sacacho), luego de ver la peliculita teníamos que hacer lo mismo en nuestro barrió de LARKAHURAS, todos los de la Patrullita trotar con piedras y después de calentar la arena meter nuestras manos, por órdenes de Sacacho y después de algunos días, nuestras manos lleno de ampollas y luego encallados queríamos romper ladrillos o maderas y no pasaba nada. 
+Así era cada película era motivo de imitar como ocurría con las películas del Oeste (KOVISKERITOS) jugando con caballos de palos de escoba en el cerro o las quebradas, o las películas de Tarzan poniendo las sogas en las cañerías de agua, o las películas de Lucha libre haciendo nuestro Cuadrilátero o (RINK) cómo furia de Titanes haciendo campeonatos de Pelea, asimismo esas películas de Novelas jugando a los Papás he hijos, dónde todos querías ser los Papás para dormir con la mamá, también imitabamos a los circos y es más teníamos nuestro propio circo, así era el barrio y lo que nos inspiraban eran las Películas que se proyectaban en esa época, se que muchos recordamos una película en particular que llevan en su memoria y mis favoritas eran las del Oeste cómo "LO BUENO, LO MALO Y LO FEO"....por ser amante, fanático y adicto al cine y las películas pido a las Autoridades se remodele y se habilite aunque no para la proyección de películas, sino como un Museo y Lugar Turístico toda esta zona incluído la Mina o los Socabones que se encuentran cercanos a este lugar incluído el TEATRO SINDICAL, pues también es uno de los Íconos y quizá a los dos otros que recuerdo como El SAN JUAN Y CINE SCALA.
+    <div style="display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: center; margin-top: 2rem;">
+        <div>
+            <img src="imagen/bajo.png" alt="Fachada principal" style="width:220px; border-radius:0.7rem; box-shadow:var(--shadow);">
+            <div style="text-align:center; margin-top:0.5rem; font-size:0.98rem;">Fachada principal actual</div>
+        </div>
+        <div>
+            <img src="imagen/reatro.png" alt="Interior histórico" style="width:220px; border-radius:0.7rem; box-shadow:var(--shadow);">
+            <div style="text-align:center; margin-top:0.5rem; font-size:0.98rem;">Interior histórico</div>
+        </div>
+        <div>
+            <img src="imagen/teatro2.jpg" alt="Evento cultural" style="width:220px; border-radius:0.7rem; box-shadow:var(--shadow);">
+            <div style="text-align:center; margin-top:0.5rem; font-size:0.98rem;">Evento cultural</div>
+        </div>
+        <div>
+            <img src="assets/images/teatro_detalle.jpg" alt="Detalle arquitectónico" style="width:220px; border-radius:0.7rem; box-shadow:var(--shadow);">
+            <div style="text-align:center; margin-top:0.5rem; font-size:0.98rem;">Detalle arquitectónico</div>
+        </div>
+    </div>
+    </div>
+
+    <!-- INICIO DE PESTAÑAS -->
+    <nav class="tabs-nav">
+        <button class="tab-btn active" data-tab="videos">Videos</button>
+        <button class="tab-btn" data-tab="modelos">Modelos</button>
+    </nav>
+    <section class="tabs-content">
+        <!-- LLAMADO A VIDEOS/MODELOS -->
+        <div id="tab-videos" class="tab-panel">
+            <div class="videos-grid">
+                <div class="video-item">
+                    <!-- Video de YouTube -->
+                    <iframe src="https://www.youtube.com/embed/ScMzIvxBSi4" title="Historia del Teatro" frameborder="0" allowfullscreen></iframe>
+                    <div class="video-desc">Documental: Historia y restauración del teatro.</div>
+                </div>
+                <div class="video-item">
+                    <!-- Video local -->
+                    <video controls poster="assets/videos/teatro_thumb.jpg">
+                        <source src="assets/videos/teatro_recorrido.mp4" type="video/mp4">
+                        Tu navegador no soporta el video.
+                    </video>
+                    <div class="video-desc">Recorrido virtual por el interior del teatro.</div>
+                </div>
+                <div class="video-item">
+                    <!-- Otro video de YouTube -->
+                    <iframe src="https://www.youtube.com/embed/32Yt7tTpDmw" title="Presentación de luces" frameborder="0" allowfullscreen></iframe>
+                    <div class="video-desc">Presentacicion de luces.</div>
+                </div>
+            </div>
+        </div>
+        <div id="tab-modelos" class="tab-panel" style="display:none;">
+            <div class="models-grid">
+                <div class="model-item">
+                    <!-- Modelo 3D local -->
+                    <model-viewer src="assets/models/teatro_exterior.glb" alt="Modelo 3D del exterior del teatro"
+                        camera-controls auto-rotate ar poster="assets/models/teatro_exterior.jpg"></model-viewer>
+                    <div class="model-desc">Modelo 3D interactivo del exterior del teatro.</div>
+                </div>
+                <div class="model-item">
+                    <!-- Modelo 3D desde internet (ejemplo de Sketchfab) -->
+                    <model-viewer src="Teatro_3_de_Octubre_0921144056_texture.glb" alt="Modelo 3D del escenario"
+                        camera-controls auto-rotate ar poster="assets/3dobjetos/theager+faced+3d+model.glb"></model-viewer>
+                    <div class="model-desc">Modelo 3D.</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <script>
+        // Manejo de pestañas
+        const tabBtns = document.querySelectorAll('.tab-btn');
+        const tabPanels = {
+            videos: document.getElementById('tab-videos'),
+            modelos: document.getElementById('tab-modelos')
+        };
+        tabBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                tabBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+                if (btn.dataset.tab === 'videos') {
+                    tabPanels.videos.style.display = '';
+                    tabPanels.modelos.style.display = 'none';
+                } else {
+                    tabPanels.videos.style.display = 'none';
+                    tabPanels.modelos.style.display = '';
+                }
+            });
+        });
+    </script>
+</body>
+</html>
